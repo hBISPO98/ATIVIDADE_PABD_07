@@ -1,6 +1,10 @@
--- Q01. Crie um procedimento chamado student_grade_points segundo os critérios abaixo: -- a. Utilize como parâmetro de entrada o conceito. Exemplo: A+, A-, ... 
--- b. Retorne os atributos das tuplas: Nome do estudante, Departamento do estudante, Título do curso, Departamento do curso, Semestre do curso, Ano do curso, Pontuação alfanumérica, Pontuação numérica.
--- c. Filtre as tuplas utilizando o parâmetro de entrada.
+/*Q01. Crie um procedimento chamado student_grade_points segundo os critérios abaixo:
+
+A. Utilize como parâmetro de entrada o conceito. Exemplo: A+, A-, ... 
+
+B. Retorne os atributos das tuplas: Nome do estudante, Departamento do estudante, Título do curso, Departamento do curso, Semestre do curso, Ano do curso, Pontuação alfanumérica, Pontuação numérica.
+
+C. Filtre as tuplas utilizando o parâmetro de entrada.*/
 CREATE OR ALTER PROCEDURE student_grade_points -- Atualiza a lógica da função sem deletar dados, permissões, vínculo, etc.
     @grade_input VARCHAR(2) --@ Permite retorno em tabelas
 AS -- Como o objeto vai funcionar
@@ -35,13 +39,13 @@ END -- Fim do BEGIN
 GO -- Força execução antes de continuar
 
 
---Q02. Crie uma função chamada return_instructor_location segundo os critérios abaixo:
+/*Q02. Crie uma função chamada return_instructor_location segundo os critérios abaixo:
 
---a. Utilize como parâmetro de entrada o nome do instrutor.
+A. Utilize como parâmetro de entrada o nome do instrutor.
 
---b. Retorne os atributos das tuplas: Nome do instrutor, Curso ministrado, Semestre do curso, Ano do curso, prédio e número da sala na qual o curso foi ministrado
+B. Retorne os atributos das tuplas: Nome do instrutor, Curso ministrado, Semestre do curso, Ano do curso, prédio e número da sala na qual o curso foi ministrado
 
---c. Exemplo: SELECT * FROM dbo.return_instructor_location('Gustafsson');
+C. Exemplo: SELECT * FROM dbo.return_instructor_location('Gustafsson');*/
 CREATE FUNCTION dbo.return_instructor_location(@instructor_name VARCHAR(100))
 RETURNS TABLE -- Retorna SELECT como tabela virtual
 AS -- Como
